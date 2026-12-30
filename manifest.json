@@ -3,10 +3,12 @@
 	"name": "Look Ma, no Head(gear)",
 	"description": "Removes the headgear from 47's various suits.  Toggle which ones you want via mod options.",
 	"authors": ["MrMike"],
-	"version": "0.3.0",
+	"version": "0.4.0",
 	"frameworkVersion": "3.0.11",
 	"url": "https://github.com/mike-koch/woa-look-ma-no-headgear",
-	"conditions": { "supportedGames": ["h3"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
 	"options": [
 		{
 			"id": "change-this-to-something-else-76c11afa6ea17539",
@@ -14,7 +16,9 @@
 			"name": "The Arkian Tuxedo",
 			"description": "Removes the mask and hood from The Arkian Tuxedo",
 			"defaultValue": false,
-			"data": { "contentFolders": ["arkian"] }
+			"data": {
+				"contentFolders": ["arkian"]
+			}
 		},
 		{
 			"id": "change-this-to-something-else-229a611bb732f25f",
@@ -22,7 +26,9 @@
 			"name": "The Big Bad Wolf Suit",
 			"description": "Removes the mask from The Big Bad Wolf Suit",
 			"defaultValue": false,
-			"data": { "contentFolders": ["wolf"] }
+			"data": {
+				"contentFolders": ["wolf"]
+			}
 		},
 		{
 			"id": "change-this-to-something-else-725c575d8b19fb7b",
@@ -30,7 +36,9 @@
 			"name": "The Club Boom DJ Suit",
 			"description": "Removes the mask from The Club Boom DJ Suit",
 			"defaultValue": false,
-			"data": { "contentFolders": ["boom"] }
+			"data": {
+				"contentFolders": ["boom"]
+			}
 		},
 		{
 			"id": "change-this-to-something-else-ac2f75312c18d316",
@@ -38,7 +46,9 @@
 			"name": "The Devil's Own",
 			"description": "Removes the mask from The Devil's Own",
 			"defaultValue": false,
-			"data": { "contentFolders": ["devil"] }
+			"data": {
+				"contentFolders": ["devil"]
+			}
 		},
 		{
 			"id": "change-this-to-something-else-db73005a86d18ebb",
@@ -46,7 +56,9 @@
 			"name": "The Egg Hunt Suit",
 			"description": "Removes the balaclava and beak from The Egg Hunt Suit",
 			"defaultValue": false,
-			"data": { "contentFolders": ["egg-hunt"] }
+			"data": {
+				"contentFolders": ["egg-hunt"]
+			}
 		},
 		{
 			"id": "change-this-to-something-else-3d3df41378523aa7",
@@ -54,7 +66,9 @@
 			"name": "The Krampus Little Helper Suit",
 			"description": "Removes the antlers from The Krampus Little Helper Suit",
 			"defaultValue": false,
-			"data": { "contentFolders": ["krampus"] }
+			"data": {
+				"contentFolders": ["krampus"]
+			}
 		}
 	]
 }

@@ -1,1 +1,33 @@
-{"factory":"[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_reward_goldmask_heroa_v0.entitytemplate].pc_entitytemplate","blueprint":"[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_reward_goldmask_heroa_v0.entitytemplate].pc_entityblueprint","patch":[{"RemoveEntity":"71419a73e69c0f19"},{"PatchEntity":["bb3f994035fd552e",{"PatchPropertyValue":["m_aBodyParts",{"ArrayPatch":[{"type":"remove","item":[{"type":"SEntityTemplateReference","value":"71419a73e69c0f19"},0]}]},true]}]}],"patchVersion":7}
+{
+	"factory": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_reward_goldmask_heroa_v0.entitytemplate].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_reward_goldmask_heroa_v0.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "71419a73e69c0f19" },
+		{
+			"PatchEntity": [
+				"bb3f994035fd552e",
+				{
+					"PatchPropertyValue": [
+						"m_aBodyParts",
+						{
+							"ArrayPatch": [
+								{
+									"type": "remove",
+									"item": [
+										{
+											"type": "SEntityTemplateReference",
+											"value": "71419a73e69c0f19"
+										},
+										0
+									]
+								}
+							]
+						},
+						true
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}
