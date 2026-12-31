@@ -3,4 +3,4 @@ Removes the headgear from 47's various suits.  Toggle which ones you want via mo
 
 ---
 
-`MrMike.LookMaNoHeadgear` v0.4.0, by MrMike. This README was automatically generated from the mod's manifest.
+`MrMike.LookMaNoHeadgear` v1.0.0, by MrMike. This README was automatically generated from the mod's manifest.
