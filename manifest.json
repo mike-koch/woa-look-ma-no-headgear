@@ -3,7 +3,7 @@
 	"name": "Look Ma, no Head(gear)",
 	"description": "Removes the headgear from 47's various suits.  Toggle which ones you want via mod options.",
 	"authors": ["MrMike"],
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"frameworkVersion": "3.0.12",
 	"url": "https://github.com/mike-koch/woa-look-ma-no-headgear",
 	"conditions": {
