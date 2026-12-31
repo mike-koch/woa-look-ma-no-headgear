@@ -11,7 +11,7 @@
 	},
 	"options": [
 		{
-			"id": "change-this-to-something-else-76c11afa6ea17539",
+			"id": "arkian",
 			"type": "boolean",
 			"name": "The Arkian Tuxedo",
 			"description": "Removes the mask and hood from The Arkian Tuxedo",
@@ -21,7 +21,7 @@
 			}
 		},
 		{
-			"id": "change-this-to-something-else-229a611bb732f25f",
+			"id": "wolf",
 			"type": "boolean",
 			"name": "The Big Bad Wolf Suit",
 			"description": "Removes the mask from The Big Bad Wolf Suit",
@@ -31,7 +31,7 @@
 			}
 		},
 		{
-			"id": "change-this-to-something-else-725c575d8b19fb7b",
+			"id": "boom",
 			"type": "boolean",
 			"name": "The Club Boom DJ Suit",
 			"description": "Removes the mask from The Club Boom DJ Suit",
@@ -41,7 +41,7 @@
 			}
 		},
 		{
-			"id": "change-this-to-something-else-ac2f75312c18d316",
+			"id": "devil",
 			"type": "boolean",
 			"name": "The Devil's Own",
 			"description": "Removes the mask from The Devil's Own",
@@ -51,7 +51,7 @@
 			}
 		},
 		{
-			"id": "change-this-to-something-else-db73005a86d18ebb",
+			"id": "egg-hunt",
 			"type": "boolean",
 			"name": "The Egg Hunt Suit",
 			"description": "Removes the balaclava and beak from The Egg Hunt Suit",
@@ -61,7 +61,7 @@
 			}
 		},
 		{
-			"id": "change-this-to-something-else-3d3df41378523aa7",
+			"id": "krampus",
 			"type": "boolean",
 			"name": "The Krampus Little Helper Suit",
 			"description": "Removes the antlers from The Krampus Little Helper Suit",
